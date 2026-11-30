@@ -85,6 +85,7 @@ img { max-width: 100%; height: auto; vertical-align: middle; }
 .publication-links svg { width: 19px; height: 19px; flex: 0 0 19px; }
 .publication-links .paper-icon { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .publication-links .github-icon { fill: currentColor; }
+.publication-links .data-icon { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .other-work { margin-top: 12px; border: 1px solid var(--line); border-radius: 4px; padding: 0 14px; }
 .other-work summary { display: flex; align-items: center; justify-content: space-between; min-height: 40px; cursor: pointer; color: var(--link); font-size: 13px; font-weight: 700; list-style: none; }
 .other-work summary::-webkit-details-marker { display: none; }
