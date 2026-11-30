@@ -26,8 +26,8 @@ img { max-width: 100%; height: auto; vertical-align: middle; }
 
 .masthead { position: sticky; z-index: 10; top: 0; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); }
 .masthead-inner { width: min(1280px, calc(100% - 48px)); min-height: 66px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.site-title { color: var(--text) !important; font-size: 19px; font-weight: 700; letter-spacing: -.025em; white-space: nowrap; }
-.site-title span { margin-left: 7px; color: var(--muted); font-weight: 400; font-size: 15px; }
+.site-title { color: var(--text) !important; font-size: 26px; font-weight: 700; letter-spacing: -.025em; white-space: nowrap; }
+.site-title span { margin-left: 7px; color: var(--muted); font-weight: 400; font-size: inherit; }
 .masthead nav { display: flex; align-items: center; gap: clamp(16px, 2.7vw, 34px); }
 .masthead nav a { color: #000000; font-size: 14px; font-weight: 600; }
 
@@ -103,7 +103,7 @@ img { max-width: 100%; height: auto; vertical-align: middle; }
 @media (max-width: 760px) {
   .masthead-inner, .site-layout { width: min(100% - 34px, 620px); }
   .masthead-inner { min-height: 60px; gap: 10px; }
-  .site-title { font-size: 17px; }
+  .site-title { font-size: 23px; }
   .site-title span { display: none; }
   .masthead nav { gap: 14px; }
   .masthead nav a { font-size: 12px; }
