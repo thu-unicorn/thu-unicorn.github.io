@@ -33,18 +33,21 @@ img { max-width: 100%; height: auto; vertical-align: middle; }
 
 .site-layout { width: min(1280px, calc(100% - 48px)); margin: 36px auto 0; display: grid; grid-template-columns: 235px minmax(0, 1fr); gap: clamp(38px, 6vw, 78px); align-items: start; }
 .profile-sidebar { position: sticky; top: 96px; padding: 2px 0 24px; color: #000; font-size: 16px; line-height: 1.6; }
+.profile-heading { margin-bottom: 14px; }
 .profile-photo { display: block; width: 170px; height: 170px; margin: 0 0 17px; object-fit: cover; object-position: center 5%; border: 1px solid var(--line); border-radius: 50%; }
 .profile-sidebar h1 { margin: 0; color: #000; font-size: 25px; line-height: 1.25; letter-spacing: -.035em; }
 .chinese-name { margin: 2px 0 11px; color: #000; font-size: 16px; }
-.profile-role { margin: 0 0 6px; color: #000; font-size: 16px; }
-.profile-affiliation { margin: 0; color: #000; font-size: 15px; }
+.profile-role { margin: 0 0 3px; color: #000; font-size: 20px; line-height: 1.4; }
+.profile-program { margin: 0; color: #000; font-size: 16px; line-height: 1.45; }
+.profile-location { display: flex; align-items: center; gap: 12px; margin: 16px 0; color: #000; font-size: 20px; line-height: 1.4; }
+.profile-location svg { width: 24px; height: 24px; flex: 0 0 24px; fill: currentColor; }
 .sidebar-rule { height: 1px; margin: 17px 0 13px; background: var(--line); }
-.sidebar-label { color: #000; font-size: 13px; font-weight: 700; letter-spacing: .11em; margin: 0 0 7px; }
+.sidebar-label { color: #000; font-size: 15px; font-weight: 700; letter-spacing: .08em; margin: 0 0 7px; }
 .interest-list { margin: 0; padding-left: 17px; }
 .interest-list li { margin-bottom: 3px; color: #000; font-size: 15px; }
-.profile-links { display: flex; flex-direction: row; flex-wrap: wrap; gap: 4px 10px; }
-.profile-links a { color: var(--link); font-size: 12px; white-space: nowrap; }
-.link-mark { display: inline-flex; color: #000000; justify-content: center; margin-right: 3px; font-weight: 700; }
+.profile-links { display: flex; flex-direction: column; gap: 12px; margin: 18px 0; }
+.profile-links a { display: flex; align-items: center; gap: 12px; color: #000000; font-size: 20px; line-height: 1.4; }
+.profile-links svg { width: 24px; height: 24px; flex: 0 0 24px; fill: currentColor; }
 
 .page-content { min-width: 0; max-width: 930px; }
 .page-section { padding: 0 0 27px; margin: 0 0 25px; border-bottom: 1px solid var(--line); }
@@ -104,15 +107,19 @@ img { max-width: 100%; height: auto; vertical-align: middle; }
   .masthead nav a { font-size: 12px; }
   .masthead nav a:nth-child(2) { display: none; }
   .site-layout { margin-top: 25px; grid-template-columns: 1fr; gap: 24px; }
-  .profile-sidebar { position: static; display: grid; grid-template-columns: 94px 1fr; column-gap: 17px; padding-bottom: 15px; border-bottom: 1px solid var(--line); }
-  .profile-photo { width: 94px; height: 94px; grid-row: 1 / span 6; margin: 2px 0 0; }
-  .profile-sidebar h1 { align-self: end; font-size: 21px; }
-  .chinese-name { margin: 1px 0 4px; }
-  .profile-role { margin-bottom: 3px; }
-  .profile-affiliation { line-height: 1.5; }
-  .sidebar-rule, .sidebar-label, .interest-list { display: none; }
-  .profile-links { grid-column: 2; display: flex; flex-direction: row; flex-wrap: wrap; gap: 3px 14px; margin-top: 8px; }
-  .profile-links a { font-size: 12px; }
+  .profile-sidebar { position: static; padding-bottom: 15px; border-bottom: 1px solid var(--line); }
+  .profile-heading { display: grid; grid-template-columns: 94px minmax(0,1fr); align-items: start; gap: 17px; margin-bottom: 14px; }
+  .profile-photo { width: 94px; height: 94px; margin: 2px 0 0; }
+  .profile-sidebar h1 { font-size: 21px; }
+  .chinese-name { margin: 1px 0 5px; }
+  .profile-role { font-size: 17px; line-height: 1.35; }
+  .profile-program { font-size: 15px; }
+  .profile-location { margin: 12px 0; font-size: 18px; }
+  .profile-links { gap: 9px; margin: 14px 0; }
+  .profile-links a { font-size: 18px; }
+  .sidebar-rule { margin: 14px 0 10px; }
+  .sidebar-label { font-size: 14px; }
+  .interest-list li { font-size: 15px; }
   .page-content { max-width: none; }
   .page-title { font-size: 23px; }
   .page-section { margin-bottom: 22px; padding-bottom: 23px; }
