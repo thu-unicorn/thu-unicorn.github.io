@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Conceptual diagram of a dynamic cognitive world model">
+  <rect width="320" height="220" rx="6" fill="#f8f9f9"/>
+  <circle cx="161" cy="111" r="72" fill="#fff" stroke="#e0e5e6" stroke-width="2"/>
+  <circle cx="161" cy="111" r="49" fill="#f2f3f3" stroke="#d5dddf" stroke-width="2" stroke-dasharray="4 5"/>
+  <path d="M51 58c31-20 61-19 86 3M183 55c32-9 61-1 82 24M257 132c-9 32-32 51-65 58M132 190c-33-5-58-23-74-53" fill="none" stroke="#2f7d95" stroke-width="2" stroke-linecap="round"/>
+  <path d="m132 56 7 5-9 3m132 12 2 9-9-3m-46 108-7-5 9-3m-123-59-3-9 9 3" fill="none" stroke="#2f7d95" stroke-width="2"/>
+  <circle cx="160" cy="110" r="19" fill="#c3e88d" stroke="#769c55" stroke-width="2"/>
+  <circle cx="161" cy="111" r="6" fill="#3d4144"/>
+  <circle cx="102" cy="91" r="10" fill="#e7f0f2" stroke="#2f7d95" stroke-width="2"/><circle cx="213" cy="89" r="10" fill="#fff0eb" stroke="#ef8b70" stroke-width="2"/>
+  <circle cx="118" cy="151" r="10" fill="#fff0eb" stroke="#ef8b70" stroke-width="2"/><circle cx="203" cy="151" r="10" fill="#e7f0f2" stroke="#2f7d95" stroke-width="2"/>
+  <path d="m110 94 33 12m34-11-10 11m-42 35 27-20m42 20-28-20" stroke="#9ba1a6" stroke-width="2"/>
+  <circle cx="49" cy="47" r="5" fill="#ef8b70"/><circle cx="280" cy="83" r="5" fill="#c3e88d"/><circle cx="190" cy="198" r="5" fill="#ef8b70"/><circle cx="53" cy="135" r="5" fill="#c3e88d"/>
+</svg>

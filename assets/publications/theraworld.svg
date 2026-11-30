@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Conceptual diagram of treatment trajectories in a medical world model">
+  <rect width="320" height="220" rx="6" fill="#f8f9f9"/>
+  <circle cx="160" cy="110" r="82" fill="#fff" stroke="#d8e0e2" stroke-width="2"/><circle cx="160" cy="110" r="58" fill="#f7faf6" stroke="#c7d1d4" stroke-width="2"/><circle cx="160" cy="110" r="31" fill="#e7f0f2" stroke="#94b3bb" stroke-width="2"/>
+  <path d="M81 144c23-1 24-53 55-53 18 0 16 32 34 32 21 0 28-51 69-49" fill="none" stroke="#2f7d95" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="82" cy="144" r="7" fill="#ef8b70" stroke="#fff" stroke-width="2"/><circle cx="136" cy="91" r="7" fill="#c3e88d" stroke="#fff" stroke-width="2"/><circle cx="170" cy="123" r="7" fill="#fff" stroke="#2f7d95" stroke-width="3"/><circle cx="239" cy="74" r="7" fill="#c3e88d" stroke="#fff" stroke-width="2"/>
+  <path d="M162 35v18m0 114v18M85 110h18m114 0h18" stroke="#d9e0e1" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="160" cy="110" r="8" fill="#2f7d95"/><path d="M145 110h30M160 95v30" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+</svg>

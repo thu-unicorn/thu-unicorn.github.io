@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Conceptual diagram of experience-guided perspective transitions">
+  <rect width="320" height="220" rx="6" fill="#f8f9f9"/>
+  <path d="M49 155c24-63 67-93 123-84 43 7 70 39 97 13" fill="none" stroke="#c7d1d4" stroke-width="3" stroke-linecap="round"/>
+  <path d="M55 159c27-31 57-36 87-16 24 16 40 12 63-10 20-20 40-23 67-7" fill="none" stroke="#2f7d95" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="51" cy="155" r="10" fill="#fff" stroke="#2f7d95" stroke-width="3"/><circle cx="108" cy="121" r="9" fill="#c3e88d" stroke="#769c55" stroke-width="2"/><circle cx="166" cy="105" r="10" fill="#fff" stroke="#ef8b70" stroke-width="3"/>
+  <circle cx="221" cy="92" r="9" fill="#c3e88d" stroke="#769c55" stroke-width="2"/><circle cx="270" cy="83" r="11" fill="#fff" stroke="#2f7d95" stroke-width="3"/>
+  <path d="M50 184h220" stroke="#e0e5e6" stroke-width="2"/><path d="M84 179v10m56-10v10m56-10v10m56-10v10" stroke="#c7d1d4" stroke-width="2"/>
+  <rect x="27" y="34" width="72" height="30" rx="15" fill="#fff" stroke="#d6dddf"/><rect x="123" y="29" width="75" height="30" rx="15" fill="#fff0eb" stroke="#ef8b70"/><rect x="222" y="30" width="72" height="30" rx="15" fill="#e7f0f2" stroke="#2f7d95"/>
+  <circle cx="48" cy="49" r="4" fill="#c3e88d"/><circle cx="145" cy="44" r="4" fill="#ef8b70"/><circle cx="244" cy="45" r="4" fill="#2f7d95"/>
+</svg>
