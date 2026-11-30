@@ -61,6 +61,8 @@ img { max-width: 100%; height: auto; vertical-align: middle; }
 .education-item h3, .experience-item h3 { margin: 0 0 2px; color: var(--text); font-size: 17px; font-weight: 700; }
 .page-section .education-item p { margin: 0; color: #000000; font-size: 15px; line-height: 1.6; }
 .page-section .education-item p.education-note { margin-top: 3px; color: #000000; font-size: 14px; }
+.education-scholarships { margin: 4px 0 0; padding-left: 19px; color: #000000; font-size: 14px; line-height: 1.6; }
+.education-scholarships li { margin: 1px 0; }
 .experience-item { padding: 2px 0 4px; }
 .experience-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 5px 16px; }
 .experience-heading span { color: #000000; font-size: 14px; font-weight: 600; letter-spacing: .07em; }
