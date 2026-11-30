@@ -67,7 +67,6 @@ img { max-width: 100%; height: auto; vertical-align: middle; }
 .page-section p.experience-place { margin: 1px 0 8px; color: #000000; font-size: 15px; }
 .experience-item ul { margin: 0; padding-left: 18px; color: #000000; font-size: 15px; line-height: 1.7; }
 .experience-item li { margin-bottom: 3px; }
-.section-intro { margin-top: -4px !important; font-size: 15px !important; }
 .publication-list { border-top: 1px solid var(--line); }
 .publication { display: grid; grid-template-columns: 176px minmax(0,1fr); gap: 20px; align-items: start; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .publication-thumb { margin: 0; width: 176px; }
