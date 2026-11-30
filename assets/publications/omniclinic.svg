@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Conceptual diagram of active evidence acquisition in a multimodal clinical sandbox">
+  <rect width="320" height="220" rx="6" fill="#f8f9f9"/>
+  <rect x="112" y="78" width="96" height="66" rx="11" fill="#fff" stroke="#2f7d95" stroke-width="2"/>
+  <circle cx="160" cy="98" r="9" fill="#c3e88d" stroke="#769c55" stroke-width="2"/>
+  <path d="M143 125c3-10 10-15 17-15s14 5 17 15" fill="#e7f0f2" stroke="#2f7d95" stroke-width="2"/>
+  <rect x="22" y="36" width="80" height="48" rx="7" fill="#fff" stroke="#d5dddf" stroke-width="2"/>
+  <path d="M34 50h54M34 61h40M34 72h31" stroke="#9ba1a6" stroke-width="3" stroke-linecap="round"/>
+  <rect x="218" y="36" width="80" height="48" rx="7" fill="#fff" stroke="#d5dddf" stroke-width="2"/>
+  <circle cx="245" cy="59" r="12" fill="#e7f0f2" stroke="#2f7d95" stroke-width="2"/>
+  <path d="M245 47v24M233 59h24" stroke="#2f7d95" stroke-width="2"/>
+  <rect x="22" y="139" width="80" height="48" rx="7" fill="#fff" stroke="#d5dddf" stroke-width="2"/>
+  <path d="M34 174v-14h12v14m5 0v-24h12v24m5 0v-9h12v9" fill="#d7ebf0" stroke="#2f7d95" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="218" y="139" width="80" height="48" rx="7" fill="#fff" stroke="#d5dddf" stroke-width="2"/>
+  <path d="M229 164h10l6-10 9 20 7-13 5 3h20" fill="none" stroke="#ef8b70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M102 60c24 0 19 28 34 29m48 0c17-2 12-29 34-29M102 163c24 0 19-27 34-28m48 0c17 2 12 28 34 28" fill="none" stroke="#9ba1a6" stroke-width="2" stroke-dasharray="4 5"/>
+  <circle cx="160" cy="174" r="20" fill="#fff0eb" stroke="#ef8b70" stroke-width="2"/>
+  <path d="m160 161 3.5 8.5 9 1-6.8 6 2 9-7.7-4.6-7.7 4.6 2-9-6.8-6 9-1z" fill="#ef8b70"/>
+  <path d="M160 145v8" stroke="#2f7d95" stroke-width="2"/>
+</svg>
