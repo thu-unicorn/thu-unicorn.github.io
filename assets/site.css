@@ -53,6 +53,7 @@ img { max-width: 100%; height: auto; vertical-align: middle; }
 .page-title::after { content: ""; display: block; width: 100%; height: 1px; margin-top: 12px; background: var(--line); }
 .page-section p { max-width: 790px; margin: 0 0 12px; color: #000000; font-size: 16px; line-height: 1.75; }
 .page-section p.lead { color: var(--text); font-size: 17px; line-height: 1.78; }
+.about-section a { text-decoration: underline; text-underline-offset: 2px; }
 .education-list { border-top: 1px solid var(--line); }
 .education-item { display: grid; grid-template-columns: 105px 1fr; gap: 13px; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .education-period { padding-top: 1px; color: #000000; font-size: 14px; font-weight: 600; white-space: nowrap; }
